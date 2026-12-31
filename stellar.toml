@@ -4,3 +4,8 @@ issuer="GDJUO6AKCNIH3HVQPNQHKFCTZGESQPM4XWUN7YRCWPLTB6GSUXIWD23J"
 name="ALFPay Token"
 desc="ALFPay Token test utility token on Pi Testnet."
 image="https://alfoncekomba38-eng.github.io/alfp-pi-token/alfp.png"
+[[CURRENCIES]]
+code="AUSD"
+issuer="GAAH4M7A4CA4VC4B2OGVLFSYT7FOZYTA5YRIXXPAX2N3OBUCRVZO55XM"
+name="Alf USD"
+desc="Alf USD asset on Pi Testnet."
